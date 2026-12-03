@@ -24,7 +24,7 @@ def exercise(workspace: Path) -> dict:
     from vercel_demo.wsgi import COOKIE, SIGNER, application
 
     factory = RequestFactory()
-    assert (5, 2, 19) <= django.VERSION[:3] < (5, 3, 0), django.get_version()
+    assert (5, 2, 20) <= django.VERSION[:3] < (5, 3, 0), django.get_version()
     seed = workspace / "demo_seed/data/runtime/demo.sqlite3"
     seed_hash = hashlib.sha256(seed.read_bytes()).hexdigest()
 

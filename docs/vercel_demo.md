@@ -5,7 +5,7 @@
 
 VercelではGitHub repositoryを取り込み、root directoryはrepositoryの先頭、frameworkはDjangoを選びます。
 このデモ用コードを含むbranchを対象にします。専用の`DJANGO_SECRET_KEY`を暗号化環境変数へ設定します。
-Python 3.13とDjango 5.2.19のruntime固定版を使い、buildで架空JSONからseedを新規生成します。
+Python 3.13とDjango 5.2.20のruntime固定版を使い、buildで架空JSONからseedを新規生成します。
 実DB・既存.env・backup・Google/OpenAIの認証情報を渡す必要はありません。
 
 ログインは`demo` / `demo`です。ログイン画面に案内を表示し、初回表示では入力済みにします。

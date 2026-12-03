@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 — Django 5.2.20のセキュリティ更新
+
+- [Djangoのセキュリティ告知](https://www.djangoproject.com/weblog/2026/dec/02/security-releases/)に沿って、公開版とVercelの架空デモの固定版・依存下限を5.2.20へ更新。
+- CIは導入したDjangoの版を確認し、架空SQLiteでのセットアップ、隔離保守試験、HTTPログインと、Vercel向けの保存・分離・初期化を検証。
+
 ## 2026-11-17 — 試用開始日を基準にした架空デモ
 
 - Vercelで新しい試用を始めた日に、法要予定・入金・訪問・年度設定を生成。
