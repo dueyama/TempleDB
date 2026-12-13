@@ -23,7 +23,7 @@
       "mode": 420
     },
     "CHANGELOG.md": {
-      "sha256": "b94c67811a7967189bcec780563a497e24a4b305d2a800051038fd17dc6951e4",
+      "sha256": "ea75ca5b44cb1d1a3f3b62548904d475ebcc50e43f86812ab2b41aed203a49c3",
       "mode": 420
     },
     "CONTRIBUTING.md": {
@@ -2507,7 +2507,7 @@
       "mode": 420
     },
     "app/config/dependencies/runtime.txt": {
-      "sha256": "dc325c9e4ad2ff7d3d36922800a6fb7d0eacbb9bf8912208595aa43db135a224",
+      "sha256": "d975d125928e79f5c78a9b54fa0944299d5bd211913291a08b13fdc2e37361a7",
       "mode": 420
     },
     "app/config/dependency_baseline.py": {
@@ -2707,7 +2707,7 @@
       "mode": 420
     },
     "app/pyproject.toml": {
-      "sha256": "e5784cf09126940a627c02bb08aa768011fe2acc724f19fa64e03a05ca0ec78b",
+      "sha256": "91afb7809a8310f9aafe0dc496c68c82aa4e0eb926e6b57b861c919272511575",
       "mode": 420
     },
     "app/static/icons/apple-touch-icon-precomposed.png": {
@@ -3330,6 +3330,10 @@
       "sha256": "46c914b04d254dc05ecf0d99aedb0092e64b9d06e45ba606abc283dde98c4738",
       "mode": 420
     },
+    "maintenance/test_document_readers.py": {
+      "sha256": "d45ac9ed11ce107246c554af598a7f45efc67c191bc560206fff9f85df63cea9",
+      "mode": 420
+    },
     "maintenance/test_layers.py": {
       "sha256": "1816e0f93b44b6911a14a34c7bfc38a5a50c99865aaf4af2069ffe1387a1d750",
       "mode": 420
@@ -3347,11 +3351,11 @@
       "mode": 420
     },
     "pyproject.toml": {
-      "sha256": "7ebc9beca9e0112ae183b4577c2ac57a075a12e3178bdaf90246355324b1d908",
+      "sha256": "159b222a7584140fc3ac3925dc8bc2ce24110b215cd30bad049ad19e42e76e8d",
       "mode": 420
     },
     "requirements.txt": {
-      "sha256": "ffa6277fe19c8e84c342898f98e2beb62e705587c62b892f2f4e5c16dbc2ec67",
+      "sha256": "070b32e6b12b17c2e2938bce6447712f90149310d2a4f55f39bfc1d57a67518d",
       "mode": 420
     },
     "systemd/env.product-staging-safety.in": {
@@ -3395,7 +3399,7 @@
       "mode": 420
     },
     "vercel_demo/build.py": {
-      "sha256": "da097183536c71cf2988f6e44a229c6bef8446d0f7175d16eae8617440cc518d",
+      "sha256": "b05dbf7b36fc2114ca6bfca606253ba2c85014b41094b87111d4c071bc9366d0",
       "mode": 420
     },
     "vercel_demo/runtime.py": {

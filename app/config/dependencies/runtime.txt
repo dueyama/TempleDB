@@ -28,7 +28,7 @@ numpy==2.5.3
 opentelemetry-api==1.44.0
 packaging==26.3
 pandas==3.0.5
-pillow==12.3.0
+pillow==13.0.0
 proto-plus==1.28.4
 protobuf==7.36.1
 psycopg-binary==3.3.5; sys_platform != 'win32'
@@ -37,7 +37,7 @@ pyasn1-modules==0.4.2
 pyasn1==0.6.4
 pycparser==3.0
 pyparsing==3.3.2
-pypdfium2==5.13.0
+pypdfium2==5.15.2
 python-dateutil==2.9.0.post0
 reportlab==4.5.1
 requests==2.34.2

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — PDF・画像読取のセキュリティ更新
+
+- PDF読取用のpypdfium2を5.15.2、画像読取用のPillowを13.0.0に固定し、依存の下限も揃えた。[pypdfium2 5.15.2](https://github.com/pypdfium2-team/pypdfium2/releases/tag/5.15.2) · [Pillow 13.0.0](https://pillow.readthedocs.io/en/stable/releasenotes/13.0.0.html)
+- 架空のチェックシートでPDF・JPEG・PNGを読み取り、印のある行とない行を判別する試験を追加。Vercelのビルドでもこの試験を実行し、使った版をログに表示する。
+
 ## 2026-12-03 — Django 5.2.20のセキュリティ更新
 
 - [Djangoのセキュリティ告知](https://www.djangoproject.com/weblog/2026/dec/02/security-releases/)に沿って、公開版とVercelの架空デモの固定版・依存下限を5.2.20へ更新。
